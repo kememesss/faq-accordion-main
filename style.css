@@ -1,19 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: sans-serif;
+    
 }
 
 body {
     background-color: hsl(275, 100%, 97%);
-}
-
-.container {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     min-height: 100vh;
+    
+}
+
+.container {
+    padding: 40px 20px;
+    background-color: white;
+    border-radius: 2%;
+    z-index: 2;
+    width: fit-content;
 }
 
 #background-pattern-desktop {
@@ -22,35 +32,40 @@ body {
     width: 100%;
     position: absolute;
     z-index: 0;
+    top: 0;
 }
 
 .accordion {
     display: flex;
     flex-direction: column;
     width: 450px;
+    font-size: 16px;
 }
 
 .accordion-title {
     display: flex;
     justify-content: space-between;
-    width: 450px;
+    align-items: center;
+    width: 460px;
     background-color: white;
-    padding: 10px 0px;
+    padding: 20px 0px;
     border-bottom: 1px solid #afafaf;
+    
 }
 
-.accordion p {
-    padding: 10px 0px;
-}
 
 .accordion-title p {
     font-weight: bold;
     padding-left: 20px;
+    padding-bottom: 0px;
+    color: hsl(292, 42%, 14%);
+    
     
 }
 
 .accordion-title.active {
     border-bottom: none;
+    padding-bottom: 0px;
 }
 
 .accordion-title img {
@@ -77,6 +92,7 @@ body {
 
 .accordion-dropdown p {
     color: hsl(292, 16%, 49%);
+    padding: 20px 0px;
 }
 
 .label {

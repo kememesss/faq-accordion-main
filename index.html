@@ -4,19 +4,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- displays site properly based on user's device -->
+
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
 
   <title>Frontend Mentor | FAQ accordion</title>
   <link rel="stylesheet" href="./style.css">
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-
 </head>
 
 <body>
-  <!-- <img id="background-pattern-desktop" src="./assets/images/background-pattern-desktop.svg"> -->
+  <img id="background-pattern-desktop" src="./assets/images/background-pattern-desktop.svg">
 
 
 
@@ -44,7 +42,7 @@
 
       </div>
 
-      <div class="accordion-title" onclick="changeImage"()>
+      <div class="accordion-title" onclick="changeImage" ()>
         <p>
           Is Frontend Mentor free?
         </p>
@@ -99,20 +97,23 @@
       acc[i].addEventListener("click", function () {
         this.classList.toggle("active");
 
-        // Get the corresponding dropdown (next sibling)
         const dropdown = this.nextElementSibling;
-
+        const img = this.querySelector("img");
 
         if (dropdown && dropdown.classList.contains("accordion-dropdown")) {
-          dropdown.classList.toggle("active"); // Or toggle display/style as needed
+          dropdown.classList.toggle("active");
+
+          if (dropdown.classList.contains("active")) {
+            img.src = "./assets/images/icon-minus.svg";
+          }
+          else {
+            img.src = "./assets/images/icon-plus.svg";
+          }
         }
       });
     }
 
-    const img = document.getElementsByClassName("image-changer");
-    function changeImage {
-      if( )
-    }
+
 
 
     // function changeImage(img) {
@@ -128,10 +129,10 @@
 
   </script>
   <!--
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div> -->
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Your Name Here</a>.
+    </div> -->
 </body>
 
 </html>
